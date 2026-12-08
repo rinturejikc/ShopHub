@@ -12,6 +12,7 @@ __pycache__/
 .env
 .env.*
 
+
 # Local database
 db.sqlite3
 
